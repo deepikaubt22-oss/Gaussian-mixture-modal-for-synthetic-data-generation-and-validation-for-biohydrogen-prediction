@@ -1,0 +1,2 @@
+# Gaussian-mixture-modal-for-synthetic-data-generation-and-validation-for-biohydrogen-prediction
+ CTGAN and GMM expanded 33 rows experimental records to 680 rows synthetic samples. Validity reached 100%, overall quality was 76.75%, and Random Forest achieved $$R^2 = 0.986$$. Key trends were preserved, but VFA and hydrogen-yield distributions showed limitations. Computational emissions were 1.05 × 10⁻⁵ kg CO₂.
